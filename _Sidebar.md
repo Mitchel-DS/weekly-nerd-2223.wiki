@@ -11,7 +11,7 @@
 - [Chanel Mepschen](https://github.com/Mitchel-DS/weekly-nerd-2223/wiki/Chanel-Mepschen)
 
 ## Articles
-[My Experience @ NXT Museum](https://github.com/Mitchel-DS/weekly-nerd-2223/wiki/My-experience-@-NXT-Museum)
+- [My Experience @ NXT Museum](https://github.com/Mitchel-DS/weekly-nerd-2223/wiki/My-experience-@-NXT-Museum)
 
 
 
