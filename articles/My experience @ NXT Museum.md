@@ -10,9 +10,9 @@ It had the relevant information about the room. Also it displayed what kind of i
 
 ## Foreign Nature by Julius Horsthuis
 
-![Room](/images/27339450-998E-4739-BC74-B0B768CEA950.GIF)
+![Room](images/27339450-998E-4739-BC74-B0B768CEA950.GIF)
 
-![Room2](/images/IMG_1429.JPG)
+![Room2](images/IMG_1429.JPG)
 
 The room above was the most interesting in my opinion. It was a room fully covered by displays showcasing a scene of moving shapes and colors. There were a lot of people just sitting and watching and taking it in. It looked relaxing, but again no interaction.
 
