@@ -4,7 +4,7 @@ For one of the weekly nerds I got the opportunity to visit NXT Museum. Which is 
 
 This was however very underwhelming. The interaction was very limited and the pieces were not very interesting. Every room had a board like this one:
 
-![Board](/images/IMG_1427.JPG)
+![Board](images/IMG_1427.JPG)
 
 It had the relevant information about the room. Also it displayed what kind of interaction was possible, which was as mentioned before mostly just looking. Which was dissapointing. 
 
