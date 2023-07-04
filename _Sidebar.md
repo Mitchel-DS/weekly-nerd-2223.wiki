@@ -1,3 +1,3 @@
-- [Susan Lau](/weekly_nerd/Susan%20Lau.md)
+[Susan Lau](https://github.com/Mitchel-DS/weekly-nerd-2223/wiki/Susan-Lau)
 
 
